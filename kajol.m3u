@@ -43,8 +43,6 @@ http://116.204.149.16/banglatv/index.m3u8
 http://116.204.149.16/globaltv/index.m3u8
 #EXTINF:-1 , Bangla Vision Ayna
 https://tvsen5.aynaott.com/banglavision/index.m3u8
-#EXTINF:-1 , Maasranga SCL
-http://20.20.20.20:8088/206/video.m3u8
 #EXTINF:-1 , Maasranga
 http://116.204.149.16/maasranga/index.m3u8
 #EXTINF:-1 , RTV
@@ -147,8 +145,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/animal_planet_hd/index.m3u8|Refer
 https://s3.itcnbd.live/server-12/stream/MjI.m3u8
 #EXTINF:-1 , Discovery Bangla2
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
-#EXTINF:-1 , Discovery SCL
-http://20.20.20.20:8088/801/video.m3u8
 #EXTINF:-1 , Discovery HD Ayna
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 #EXTINF:-1 ", Sangeet Bangla Ayna
