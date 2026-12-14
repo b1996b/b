@@ -91,8 +91,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/in
 http://103.175.73.12:8080/live/664/664_0.m3u8
 #EXTINF:-1 , Ruposhi Bangla
 http://cdn.pishow.tv/ott/live/1039/master.m3u8
-#EXTINF:-1 ", Star Jalsha Yup
-http://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 ", Star Jalsha 3
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 ", Star Jalsha 4
@@ -103,16 +101,12 @@ https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 , Zee Bangla 2
 https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
-#EXTINF:-1 , Zee Bangla Yup
-http://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 #EXTINF:-1 , Zee Bangla2
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 #EXTINF:-1 , Zee Bangla SCL
 http://20.20.20.20:8088/301/video.m3u8
 #EXTINF:-1 , Colors Bangla icy
 http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/133492.ts
-#EXTINF:-1 , Colors Bangla Yup
-http://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 #EXTINF:-1 , Colors Bangla SCL
 http://20.20.20.20:8088/304/video.m3u8
 #EXTINF:-1 , Sananda TV
