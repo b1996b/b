@@ -129,16 +129,6 @@ http://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
 http://ashtv.com.bd/server/iptv/jmovies.m3u8|Referer=https://ashtv.com.bd
 #EXTINF:-1 , Jalsha Bangla Movies
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1 , ZEE Bangla Cinema1
-https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0zMDU.m3u8
-#EXTINF:-1 , ZEE Bangla Cinema2
-https://s3.itcnbd.live/server-12/stream/NDM.m3u8
-#EXTINF:-1 , ZEE Bangla Cinema3
-http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/171466.ts
-#EXTINF:-1 , ZEE Bangla Cinema4
-http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/33655.ts
-#EXTINF:-1 , Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=scn
 #EXTINF:-1 , Colors Bangla Cinema2
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
 #EXTINF:-1 , Sonar Bangla Movie
@@ -237,38 +227,22 @@ https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 , PTC Music
 https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 , Zee Cinema SCL
-http://20.20.20.20:8088/406/video.m3u8
 #EXTINF:-1 , Zee Cinema
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
-#EXTINF:-1 , Star Gold SCL
-http://20.20.20.20:8088/402/video.m3u8
-#EXTINF:-1 , Sony ENT SCL
-http://20.20.20.20:8088/403/video.m3u8
 #EXTINF:-1 , Sony Max
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts
 #EXTINF:-1 , The movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 #EXTINF:-1 , The movie Club+
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ad
-#EXTINF:-1 , Live Sports SCL
-http://20.20.20.20:8088/101/video.m3u8
-#EXTINF:-1 , A Sports SCL
-http://20.20.20.20:8088/127/video.m3u8
 #EXTINF:-1 , A Sports Ayna
 https://tvsen7.aynaott.com/asports-bkp/index.m3u8
 #EXTINF:-1 , Nagorik HD BDIX
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 , T-sports Hd SCL
-http://20.20.20.20:8088/102/video.m3u8
 #EXTINF:-1 , T-sports Hd Ayna
 https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8
-#EXTINF:-1 , Star sports1 SCL
-http://20.20.20.20:8088/110/video.m3u8
 #EXTINF:-1 , Star sports1 Hindi
 http://starsportshindiii.pages.dev/360p.m3u8
-#EXTINF:-1 , Star sports2 SCL
-http://20.20.20.20:8088/115/video.m3u8
 #EXTINF:-1 , Star sports2 ayna1
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 #EXTINF:-1 , Star sports2 ayna2
@@ -277,12 +251,6 @@ https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.ts.m3u8
 https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 #EXTINF:-1 , Willow Cricket2
 https://tvsen7.aynaott.com/Sports1/index.m3u8
-#EXTINF:-1 , Sony Ten1 SCL
-http://20.20.20.20:8088/119/video.m3u8
-#EXTINF:-1 , Sony Ten2 SCL
-http://20.20.20.20:8088/120/video.m3u8
-#EXTINF:-1 , Sony Ten3 SCL
-http://20.20.20.20:8088/121/video.m3u8
 #EXTINF:-1 , Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
 #EXTINF:-1 , ZB Cartoon
