@@ -95,20 +95,14 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628
 https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
 #EXTINF:-1 , Zee Bangla2
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1 , Zee Bangla SCL
-http://20.20.20.20:8088/301/video.m3u8
 #EXTINF:-1 , Colors Bangla icy
 http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/133492.ts
-#EXTINF:-1 , Colors Bangla SCL
-http://20.20.20.20:8088/304/video.m3u8
 #EXTINF:-1 , Sananda TV
 http://115.187.41.216:8080/hls/sanandatv/index.m3u8
 #EXTINF:-1 , MON tv
 http://115.187.41.216:8080/hls/montvbangla/index.m3u8
 #EXTINF:-1 , ZB Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
-#EXTINF:-1 , Jalsha Movies SCL
-http://20.20.20.20:8088/303/video.m3u8
 #EXTINF:-1 , Jalsha Movies HD
 http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=scn
 #EXTINF:-1 , Jalsha Movies HD2
@@ -135,8 +129,6 @@ https://tvsen6.aynaott.com/channel52/index.m3u8
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 , Akash Aath
 http://103.175.73.12:8080/live/660/660_0.m3u8
-#EXTINF:-1 , Sony Aath SCL
-http://20.20.20.20:8088/306/video.m3u8
 #EXTINF:-1 , Sony Aath
 http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/33609.ts
 #EXTINF:-1 , Khushboo Bangla EKTV
@@ -159,8 +151,6 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
 http://20.20.20.20:8088/801/video.m3u8
 #EXTINF:-1 , Discovery HD Ayna
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
-#EXTINF:-1 , Nat Geo SCL
-http://20.20.20.20:8088/802/video.m3u8
 #EXTINF:-1 ", Sangeet Bangla Ayna
 https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 #EXTINF:-1 ", Sangeet Bangla Ektv
